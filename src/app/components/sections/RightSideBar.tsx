@@ -1,7 +1,6 @@
 "use client";
 import {
   Github,
-  Instagram,
   Linkedin,
   Twitter,
 } from "lucide-react";

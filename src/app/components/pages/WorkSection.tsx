@@ -1,6 +1,6 @@
 "use client";
 
-import { Github, Link, Rocket } from "lucide-react";
+import { Link, Rocket } from "lucide-react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 

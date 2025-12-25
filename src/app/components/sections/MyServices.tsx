@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Figma, LayoutDashboard, Link, Puzzle, Sparkles } from "lucide-react";
+import { ArrowRight,  LayoutDashboard, Link, Puzzle, Sparkles } from "lucide-react";
 import { motion } from "framer-motion";
 import { useCurrPage } from "@/lib/store";
 
