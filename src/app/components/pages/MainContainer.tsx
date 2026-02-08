@@ -4,7 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { Mail } from "lucide-react";
 import { useEffect, useState } from "react";
-import ScheduleCallButton from "../ui/ScheduleCallButton";
+
 import AnimatedSection from "../framer/AnimatedSection";
 import ExperienceSection from "../sections/Experience";
 import StackSection from "../sections/MyStacks";
@@ -77,7 +77,7 @@ function MainContainer() {
               >
                 <Mail size={18} /> CONTACT ME
               </button>
-              <ScheduleCallButton />
+              
             </div>
           </div>
         </div>

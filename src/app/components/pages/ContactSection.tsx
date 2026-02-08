@@ -4,7 +4,7 @@ import { useRef, useState } from 'react';
 import { Mail, FileUser } from 'lucide-react';
 import { motion } from 'framer-motion';
 import emailjs from '@emailjs/browser';
-import ScheduleCallButton from '../ui/ScheduleCallButton';
+
 
 export default function ContactSection() {
   const form = useRef<HTMLFormElement>(null);
@@ -100,7 +100,7 @@ export default function ContactSection() {
           >
             <FileUser size={18} /> RESUME
           </a>
-          <ScheduleCallButton />
+          
         </div>
 
         <div className="w-full border-b border-dashed border-[#202021] my-6" />
